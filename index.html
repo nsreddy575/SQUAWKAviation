@@ -1,217 +1,45 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Squawk Aviation Services provides personalised aviation career guidance, pilot training support and financial planning advice.">
-  <title>Squawk Aviation Services | From Aspiration to Aviation</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Squawk Aviation Services helps aspiring pilots and aviation professionals plan training, licensing, financing and career preparation in India and overseas.">
+<title>Squawk Aviation Services | Your Aviation Journey, Clearly Planned</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071b33;--navy2:#0d2b4b;--blue:#1685e8;--sky:#69c5ff;--gold:#f2b84b;--ink:#13243a;--muted:#627287;--pale:#f3f7fb;--white:#fff;--line:#dce6f0;--radius:20px;--shadow:0 18px 50px rgba(7,27,51,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);line-height:1.65}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.15;margin:0 0 16px}h1{font-size:clamp(2.5rem,6vw,5.1rem);letter-spacing:-.055em}h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.04em}h3{font-size:1.25rem}p{margin:0 0 18px;color:var(--muted)}a{text-decoration:none;color:inherit}.container{width:min(1160px,92%);margin:auto}.eyebrow{color:var(--blue);font-weight:800;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:700;transition:.2s;border:1px solid transparent}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--blue);color:white;box-shadow:0 10px 24px rgba(22,133,232,.25)}.btn-outline{border-color:#ffffff65;color:#fff}.btn-dark{background:var(--navy);color:#fff}.btn-light{background:#eaf4ff;color:var(--navy)}
+header{position:absolute;top:0;left:0;right:0;z-index:30;height:86px;background:linear-gradient(90deg,rgba(8,32,69,.92),rgba(13,52,99,.72));border-bottom:1px solid rgba(255,255,255,.12);backdrop-filter:blur(8px)}.nav{height:86px}.brand{color:#fff}.brand-mark{border:1px solid #79baf0;border-radius:50%;background:transparent;color:#79baf0}.navlinks{gap:20px}.navlinks a{color:#eef5fd;font-size:.78rem}.navlinks a:hover{color:#f2b84b}.hero{padding-top:150px!important;min-height:720px;background-position:center!important;background-size:cover!important}.hero-tag{display:none}.hero .eyebrow{color:#fff;font-size:.92rem;letter-spacing:.12em;border-bottom:3px solid #f2b84b;padding-bottom:10px;width:max-content}.hero h1{font-size:clamp(3rem,5.2vw,4.8rem);max-width:760px;text-shadow:0 4px 22px rgba(3,18,45,.35)}.hero h1 span{color:#f2b84b!important}.hero p{max-width:590px;font-size:1.02rem}.hero-stats{position:absolute;left:4%;right:4%;bottom:0;min-height:118px;margin:0;padding:20px 0;border-top:1px solid rgba(255,255,255,.16);border-bottom:1px solid rgba(255,255,255,.10);display:grid;grid-template-columns:repeat(3,1fr);align-items:center;text-align:center}.stat{border-right:1px solid rgba(255,255,255,.18)}.stat:last-child{border-right:0}.hero-actions .btn-primary{background:#f2b84b;color:#071b33;box-shadow:none}.hero-actions .btn-outline{background:rgba(10,42,86,.72)}
+.hero{background-image:linear-gradient(105deg,#06172bef 0%,#0b2747d9 50%,#0b274744 100%),url('assets/cockpit-hero.jpg') !important;background-position:center;background-size:cover;color:white;padding:105px 0 80px;position:relative;overflow:hidden}.hero .eyebrow{color:#85d0ff}.hero p{color:#d4e2f0;font-size:1.15rem;max-width:650px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0}.hero-note{font-size:.86rem;color:#b7c9dc}.hero-stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:55px;padding-top:25px;border-top:1px solid #ffffff30}.stat strong{display:block;font:800 1.55rem Manrope;color:white}.stat span{font-size:.86rem;color:#c3d3e4}.hero-tag{display:none!important}.hero .hero-tag{display:none!important}
+section{padding:90px 0}.section-head{max-width:720px;margin-bottom:42px}.section-head p{font-size:1.08rem}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 8px 24px #0b274708}.card:hover{box-shadow:var(--shadow);transform:translateY(-3px);transition:.2s}.card .number{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:13px;background:#e9f4ff;color:var(--blue);font-weight:800;margin-bottom:18px}.card p{font-size:.96rem}.card a{color:var(--blue);font-weight:700}.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.photo{min-height:420px;border-radius:26px;background:url('https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:var(--shadow);position:relative}.photo-badge{position:absolute;bottom:24px;left:24px;background:white;padding:18px 22px;border-radius:16px;box-shadow:var(--shadow);max-width:250px}.photo-badge strong{display:block;font:800 1.3rem Manrope;color:var(--navy)}.checklist{list-style:none;padding:0;margin:24px 0}.checklist li{margin:13px 0;color:var(--ink);display:flex;gap:12px}.checklist li:before{content:'✓';color:var(--blue);font-weight:900;background:#eaf4ff;border-radius:50%;width:24px;height:24px;display:grid;place-items:center;flex:none}
+.pale{background:var(--pale)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{padding:24px;border-top:3px solid var(--blue);background:white;border-radius:0 0 16px 16px}.step small{color:var(--blue);font-weight:800;letter-spacing:.1em}.step h3{margin-top:12px}.step p{font-size:.92rem}.destinations{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.destination{height:220px;border-radius:18px;overflow:hidden;position:relative;color:white;background-size:cover;background-position:center;display:flex;align-items:end;padding:22px}.destination:before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#071b33e8,#071b3300 80%)}.destination div{position:relative}.destination h3{margin:0}.destination span{font-size:.82rem;color:#d6e6f6}.finance{background:linear-gradient(115deg,var(--navy),var(--navy2));color:white;border-radius:28px;padding:50px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}.finance p{color:#c7d8e9}.finance .card{background:#ffffff10;border-color:#ffffff20;color:white}.finance .card p{color:#c7d8e9}.pathways{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.pathway{background:#fff;border:1px solid var(--line);padding:22px;border-radius:16px}.pathway .symbol{font-size:1.6rem;margin-bottom:12px}.pathway p{font-size:.86rem}.faq{max-width:850px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:20px 0}.faq summary{font-weight:700;cursor:pointer;font-family:Manrope}.faq details p{padding-top:15px;margin-bottom:0}.cta{background:linear-gradient(110deg,#0a2b4c,#0b4b82);color:white;text-align:center;padding:75px 20px}.cta p{color:#cfe1f2;max-width:650px;margin:0 auto 28px}.cta h2{max-width:760px;margin:0 auto 18px}.contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}.contact-panel{background:var(--navy);color:white;padding:34px;border-radius:22px}.contact-panel p{color:#c7d8e9}.form{display:grid;grid-template-columns:1fr 1fr;gap:16px}.form label{font-size:.85rem;font-weight:700}.form input,.form select,.form textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;margin-top:7px;font:inherit;background:white}.form textarea{min-height:120px;resize:vertical}.full{grid-column:1/-1}.consent{font-size:.8rem;color:var(--muted);font-weight:400}footer{background:#06172b;color:#d8e5f2;padding:45px 0 25px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footer-grid p{color:#aebfd1;font-size:.9rem}.footer-links{display:grid;gap:9px;font-size:.9rem}.copyright{border-top:1px solid #ffffff20;margin-top:35px;padding-top:20px;font-size:.8rem;color:#aebfd1}.whatsapp{position:fixed;right:20px;bottom:20px;z-index:30;background:#20b968;color:white;border-radius:999px;padding:14px 19px;font-weight:800;box-shadow:0 10px 25px #0003}
+header{background:transparent!important;box-shadow:none!important;border-bottom:1px solid rgba(255,255,255,.10)!important;backdrop-filter:none!important}.hero{min-height:720px!important;padding-bottom:170px!important}.hero-bottom-menu{position:absolute;left:4%;right:4%;bottom:32px;height:122px;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.12);background:rgba(5,25,58,.25);backdrop-filter:blur(2px)}.hero-bottom-menu a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;border-right:1px solid rgba(255,255,255,.18);padding:12px}.hero-bottom-menu a:last-child{border-right:0}.hero-bottom-menu a>span{height:30px;font-size:24px;line-height:1;margin-bottom:7px}.hero-bottom-menu strong{font-size:13px}.hero-bottom-menu small{font-size:9px;color:#bdcbe0;margin-top:5px}.hero-scroll{position:absolute;bottom:5px;left:50%;transform:translateX(-50%);color:#fff;font-size:24px}.hero-note{display:none}.hero-stats{display:none!important}.hero-bottom-menu{z-index:5}.hero-bottom-menu a:hover{background:rgba(255,255,255,.08)}@media(max-width:900px){.navlinks{display:none}.cards{grid-template-columns:1fr 1fr}.split,.finance,.contact{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.destinations{grid-template-columns:1fr 1fr}.pathways{grid-template-columns:1fr 1fr}.photo{min-height:320px}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){section{padding:65px 0}.hero{padding:75px 0 55px}.cards,.steps,.destinations,.pathways,.form,.footer-grid{grid-template-columns:1fr}.hero-stats{gap:22px}.finance{padding:28px}.btn{width:100%}.whatsapp{right:12px;bottom:12px;padding:12px 15px}.nav{height:68px}}
+@media(min-width:901px){header .nav{display:grid!important;grid-template-columns:210px 1fr auto!important;width:94%!important;height:86px!important;align-items:center!important}.brand{grid-column:1}.navlinks{grid-column:2!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-end!important;flex-wrap:nowrap!important;gap:10px!important;width:auto!important;margin:0 12px!important}.navlinks a{display:inline-block!important;white-space:nowrap!important;font-size:11px!important}.nav>a.btn{grid-column:3!important;display:inline-flex!important;width:auto!important;white-space:nowrap!important;height:44px!important}.hero{height:720px!important;padding-top:106px!important;padding-bottom:150px!important}.hero .eyebrow{margin:0 0 10px!important;font-size:12px!important}.hero h1{font-size:46px!important;line-height:1.01!important;margin:0 0 10px!important}.hero p{font-size:14px!important;line-height:1.45!important;max-width:520px!important;margin:0 0 10px!important}.hero-actions{margin:10px 0 0!important}.hero-actions .btn{height:42px!important;padding:8px 16px!important}.hero-bottom-menu{bottom:12px!important;height:112px!important}}
+.site-logo{display:block;width:210px;height:70px;object-fit:contain}.footer-logo{width:220px;height:auto}.brand-mark{display:none}@media(max-width:560px){.site-logo{width:170px;height:58px}.footer-logo{width:190px}}
+</style>
 </head>
 <body>
-  <header class="site-header" id="top">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Squawk Aviation Services home">
-        <img src="assets/logo.svg" alt="Squawk Aviation Services">
-      </a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#about">About Us</a>
-        <a href="#courses">Courses</a>
-        <a href="#pilot">Pilot Training</a>
-        <a href="#career">Career Guidance</a>
-        <a href="#partners">Training Partners</a>
-        <a href="#fees">Fees &amp; Loans</a>
-        <button class="nav-enquire whatsapp-trigger">Enquire Now <span>↗</span></button>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-backdrop" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow"><span></span> Your aviation journey, clearly planned</div>
-          <h1>From Aspiration<br>to <em>Aviation.</em></h1>
-          <p>Expert guidance for your training, licensing and aviation career — in India or overseas.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#courses">Explore Courses <span>→</span></a>
-            <button class="btn btn-glass whatsapp-trigger">Talk to an Advisor <span>↗</span></button>
-          </div>
-          <div class="trust-row">
-            <div><strong>15+</strong><span>Years of experience</span></div>
-            <div><strong>5</strong><span>Career pathways</span></div>
-            <div><strong>India &amp; Global</strong><span>Training options</span></div>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="route-card">
-            <span class="route-dot dot-one"></span>
-            <span class="route-dot dot-two"></span>
-            <svg viewBox="0 0 500 220" aria-hidden="true"><path d="M20 190 C130 190 130 42 250 84 S355 40 470 18" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="7 8"/><path d="M446 10l25 8-20 17" fill="none" stroke="#fff" stroke-width="2"/></svg>
-            <div class="flight-badge"><span>✈</span><div><small>Next destination</small><strong>Your career</strong></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="courses section" id="courses">
-      <div class="container">
-        <div class="section-heading">
-          <div><span class="kicker">Career pathways</span><h2>Choose where you want to go</h2></div>
-          <p>Discover the right course and training route for your goals, eligibility and budget.</p>
-        </div>
-        <div class="course-grid">
-          <article class="course-card featured">
-            <div class="card-top"><span>01</span><span class="tag">Flagship</span></div>
-            <div class="card-icon"><svg viewBox="0 0 48 48"><path d="M24 5l3 14 16 9v4l-16-4-3 10v5l6 3v2H18v-2l6-3v-5l-3-10-16 4v-4l16-9 3-14z" fill="currentColor"/></svg></div>
-            <h3>Pilot Training</h3><p>CPL, instrument and multi-engine training guidance.</p><a href="#pilot">Explore pathway <span>→</span></a>
-          </article>
-          <article class="course-card"><div class="card-top"><span>02</span></div><div class="card-icon">✦</div><h3>Cabin Crew</h3><p>Grooming, communication and airline interview preparation.</p><a href="#career">View details <span>→</span></a></article>
-          <article class="course-card"><div class="card-top"><span>03</span></div><div class="card-icon">⚙</div><h3>Aircraft Maintenance</h3><p>Guidance for AME courses and technical career pathways.</p><a href="#career">View details <span>→</span></a></article>
-          <article class="course-card"><div class="card-top"><span>04</span></div><div class="card-icon">⌂</div><h3>Ground Operations</h3><p>Airport, passenger, ramp and ground staff pathways.</p><a href="#career">View details <span>→</span></a></article>
-          <article class="course-card"><div class="card-top"><span>05</span></div><div class="card-icon">◫</div><h3>Commercial Aviation</h3><p>Reservations, ticketing and airline commercial operations.</p><a href="#career">View details <span>→</span></a></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="about section" id="about">
-      <div class="container about-grid">
-        <div class="about-image">
-          <img src="https://images.unsplash.com/photo-1540339832862-474599807836?auto=format&fit=crop&w=1200&q=85" alt="Aircraft preparing for departure">
-          <div class="experience-badge"><strong>15+</strong><span>Years of<br>aviation experience</span></div>
-        </div>
-        <div class="about-copy">
-          <span class="kicker">About Squawk</span>
-          <h2>Your trusted guide to an aviation career.</h2>
-          <p class="lead">Choosing an aviation career is a major decision. We help you understand the route, costs, requirements and opportunities before you commit.</p>
-          <p>With practical industry knowledge and a network of airline pilots and aviation professionals, Squawk Aviation Services connects aspiring candidates with personalised counselling and suitable training pathways in India and overseas.</p>
-          <div class="about-list">
-            <div><span>01</span><p>Personalised course selection</p></div>
-            <div><span>02</span><p>Training institution guidance</p></div>
-            <div><span>03</span><p>Career and interview preparation</p></div>
-            <div><span>04</span><p>Transparent financial planning</p></div>
-          </div>
-          <button class="text-link whatsapp-trigger">Speak with our team <span>→</span></button>
-        </div>
-      </div>
-    </section>
-
-    <section class="pilot section" id="pilot">
-      <div class="container">
-        <div class="pilot-head">
-          <div><span class="kicker light">Pilot training</span><h2>Your dream of flying starts with the right guidance.</h2></div>
-          <p>From choosing a flight school to preparing for the airline, we help you see the complete pathway.</p>
-        </div>
-        <div class="pilot-layout">
-          <div class="pathway">
-            <div class="path-step active"><span>01</span><div><small>Foundation</small><strong>Eligibility &amp; Counselling</strong></div></div>
-            <div class="path-step"><span>02</span><div><small>Training</small><strong>CPL &amp; Ratings</strong></div></div>
-            <div class="path-step"><span>03</span><div><small>Development</small><strong>Type Rating Guidance</strong></div></div>
-            <div class="path-step"><span>04</span><div><small>Destination</small><strong>Airline Preparation</strong></div></div>
-          </div>
-          <div class="pilot-services">
-            <article><span class="service-num">01</span><div><h3>Career &amp; Flight School Guidance</h3><p>Understand eligibility, licensing, costs and suitable flying schools in India or overseas.</p></div></article>
-            <article><span class="service-num">02</span><div><h3>Training &amp; Licensing Support</h3><p>CPL, Instrument and Multi-Engine Rating guidance, documentation and DGCA pathways.</p></div></article>
-            <article><span class="service-num">03</span><div><h3>Type Rating Options</h3><p>Explore approved organisation options and understand prerequisites, fees and airline requirements.</p></div></article>
-            <article><span class="service-num">04</span><div><h3>Airline Career Preparation</h3><p>Technical, aptitude and HR interview preparation for the next stage of your airline journey.</p></div></article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="career section" id="career">
-      <div class="container career-grid">
-        <div class="career-copy">
-          <span class="kicker">Career readiness</span>
-          <h2>Training is the beginning. Career readiness comes next.</h2>
-          <p>Build confidence for the recruitment process with discipline-specific preparation and industry awareness.</p>
-          <button class="btn btn-primary whatsapp-trigger">Plan My Career <span>→</span></button>
-        </div>
-        <div class="career-cards">
-          <article><span>01</span><h3>Aspiring Pilots</h3><p>Technical subjects, simulator assessments, HR interviews and airline process awareness.</p></article>
-          <article><span>02</span><h3>Cabin Crew</h3><p>Grooming, communication, group discussions and interview preparation.</p></article>
-          <article><span>03</span><h3>Airport &amp; Commercial</h3><p>Customer service, airport operations and professional communication skills.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="partners section" id="partners">
-      <div class="container partners-grid">
-        <div class="partner-copy"><span class="kicker">Training network</span><h2>Explore quality opportunities, worldwide.</h2><p>We help you compare course requirements, training standards, costs and locations — while encouraging independent verification of approvals and availability.</p><ul><li>India and international opportunities</li><li>Course and fee comparisons</li><li>Application and enrolment guidance</li><li>Accommodation and living expense planning</li></ul></div>
-        <div class="globe-panel"><div class="globe"><span class="location loc-one">IN</span><span class="location loc-two">PH</span><span class="location loc-three">AE</span><span class="location loc-four">AU</span></div><div class="panel-stat"><strong>India</strong><span>and overseas</span></div></div>
-      </div>
-    </section>
-
-    <section class="fees section" id="fees">
-      <div class="container fees-grid">
-        <div><span class="kicker">Financial clarity</span><h2>Plan your training with confidence.</h2></div>
-        <div class="fee-items">
-          <article><span>01</span><h3>Cost comparison</h3><p>Understand fees across institutions and programmes.</p></article>
-          <article><span>02</span><h3>Living expenses</h3><p>Plan for accommodation and day-to-day costs.</p></article>
-          <article><span>03</span><h3>Loan guidance</h3><p>Understand bank documentation and eligibility requirements.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-section">
-      <div class="container cta-inner">
-        <div><span>Ready for takeoff?</span><h2>Start your aviation journey today.</h2></div>
-        <button class="btn btn-white whatsapp-trigger">Send an Enquiry <span>→</span></button>
-      </div>
-    </section>
-
-    <section class="faq section" id="contact">
-      <div class="container faq-grid">
-        <div><span class="kicker">Questions</span><h2>Before you begin</h2><p>Get clarity on the route ahead.</p></div>
-        <div class="accordion">
-          <details open><summary>How do I become a pilot after Class 12?<span>+</span></summary><p>The pathway generally includes subject eligibility, medical requirements, DGCA processes, CPL training and licence requirements. We help you understand each stage based on your goals.</p></details>
-          <details><summary>Can you help me study in India or overseas?<span>+</span></summary><p>Yes. We help candidates explore suitable training opportunities in India and international destinations, including the process and cost considerations.</p></details>
-          <details><summary>Does completing a type rating guarantee employment?<span>+</span></summary><p>No. Airline eligibility and recruitment requirements vary. We help you understand the pathway and encourage verification with the relevant authority and approved organisation.</p></details>
-          <details><summary>Can you guarantee a loan or placement?<span>+</span></summary><p>No. Education loans and recruitment opportunities depend on bank policies, eligibility and external requirements. We provide guidance, not guarantees.</p></details>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-grid">
-      <div class="footer-brand"><img src="assets/logo.svg" alt="Squawk Aviation Services"><p>From Aspiration to Aviation.</p></div>
-      <div><h3>Explore</h3><a href="#about">About Us</a><a href="#courses">Courses</a><a href="#pilot">Pilot Training</a><a href="#career">Career Guidance</a></div>
-      <div><h3>Services</h3><a href="#partners">Training Partners</a><a href="#fees">Fees &amp; Loans</a><a href="#pilot">Type Rating</a><a href="#contact">FAQs</a></div>
-      <div class="footer-contact"><h3>Visit</h3><p>Hyderabad, India</p><button class="footer-whatsapp whatsapp-trigger">Chat on WhatsApp <span>↗</span></button></div>
-    </div>
-    <div class="container footer-bottom"><p>© 2026 Squawk Aviation Services</p><p>Career guidance only. No licence, visa, loan, admission or employment outcome is guaranteed.</p></div>
-  </footer>
-
-  <button class="floating-whatsapp whatsapp-trigger" aria-label="Enquire on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 00-10.8 20.3L3 29l5.9-2.1A13 13 0 1016 3zm0 23.5a10.4 10.4 0 01-5.3-1.5l-.4-.2-3.5 1.3 1.2-3.4-.3-.5A10.5 10.5 0 1126.5 16 10.5 10.5 0 0116 26.5zm5.8-7.9c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.6 8.6 0 01-2.5-1.5 9.5 9.5 0 01-1.7-2.2c-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2.1-.4 0-.6l-1-2.3c-.3-.6-.6-.5-.8-.5h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.9 5.2.8.3 1.5.5 2 .7.8.3 1.6.2 2.2.1.7-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4z" fill="currentColor"/></svg></button>
-
-  <div class="modal" id="enquiryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-backdrop"></div>
-    <div class="modal-panel">
-      <button class="modal-close" aria-label="Close enquiry form">×</button>
-      <div class="modal-heading"><span class="kicker">Send your enquiry</span><h2 id="modalTitle">Let’s plan your next step.</h2></div>
-      <form id="enquiryForm">
-        <div class="form-grid">
-          <label>Full Name<input type="text" name="name" required placeholder="Your name"></label>
-          <label>Mobile / WhatsApp<input type="tel" name="mobile" required placeholder="Your mobile number"></label>
-          <label>Email Address<input type="email" name="email" placeholder="name@example.com"></label>
-          <label>City &amp; State<input type="text" name="location" placeholder="City, State"></label>
-          <label>Course of Interest<select name="course" required><option value="">Select a course</option><option>Pilot Training</option><option>Cabin Crew Training</option><option>Aircraft Maintenance Engineering</option><option>Ground Staff Training</option><option>Commercial Aviation Courses</option><option>Type Rating Programs</option></select></label>
-          <label>Preferred Location<select name="locationPreference"><option>Not Sure</option><option>India</option><option>Overseas</option></select></label>
-          <label>Highest Qualification<input type="text" name="qualification" placeholder="Qualification"></label>
-          <label>Preferred Time to Contact<select name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
-        </div>
-        <label class="full-label">Your Message<textarea name="message" rows="3" placeholder="Tell us about your goals or questions"></textarea></label>
-        <label class="consent"><input type="checkbox" required><span>I agree to be contacted about my enquiry and have read the website Privacy Policy.</span></label>
-        <button class="btn btn-primary submit-btn" type="submit">Send via WhatsApp <span>↗</span></button>
-      </form>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
+<header><div class="container nav"><a class="brand" href="#home"><img class="site-logo" src="assets/Logo.png" alt="Squawk Aviation Services"></a><nav class="navlinks"><a href="#home" style="color:#f2b84b">Home</a><a href="#pilot">Pilot Training</a><a href="#pathways">Career Pathways</a><a href="#fees">Fees &amp; Loans</a><a href="#about">About Us</a><a href="#faq">Blog</a></nav><a class="btn btn-primary" style="background:#f2b84b;color:#071b33" href="#contact">Contact Us →</a></div></header>
+<main>
+<section class="hero" id="home"><div class="container"><div class="eyebrow">YOUR AVIATION JOURNEY, CLEARLY PLANNED</div><h1>Dream of Flying.<br>Plan Your Future.<br><span style="color:var(--sky)">Become a Pilot.</span></h1><p>From your first career decision to flight training and airline preparation, Squawk Aviation Services helps you navigate your aviation journey with clarity, industry insight and personalised guidance.</p><div class="hero-actions"><a class="btn btn-primary" href="#pilot">Explore Pilot Training →</a><a class="btn btn-outline" href="#contact">Talk to an Aviation Advisor ↗</a></div><div class="hero-note">India &amp; international training options · Licensing pathway guidance · Career preparation</div><div class="hero-bottom-menu" aria-label="Key services"><a href="#pilot"><span>✈</span><strong>Pilot Training</strong><small>From CPL to Airline Career</small></a><a href="#destinations"><span>◎</span><strong>Training Worldwide</strong><small>India &amp; International Options</small></a><a href="#pathways"><span>▣</span><strong>Career Guidance</strong><small>Multiple Aviation Pathways</small></a><a href="#fees"><span>⌑</span><strong>Fees &amp; Loan Support</strong><small>Plan Your Investment</small></a><a href="#about"><span>◆</span><strong>Trusted Expertise</strong><small>15+ Years of Experience</small></a></div><div class="hero-scroll" aria-hidden="true">⌄</div></div></section>
+<section id="pathways"><div class="container"><div class="section-head"><div class="eyebrow">CAREER PATHWAYS</div><h2>One industry.<br>Many ways to take off.</h2><p>Discover aviation career options and understand the training, qualifications and preparation each pathway may require.</p></div><div class="cards"><article class="card"><span class="number">01</span><h3>Commercial Pilot</h3><p>CPL pathway planning, flying school selection, instrument and multi-engine training guidance, licensing and airline preparation.</p><a href="#pilot">Explore pilot training →</a></article><article class="card"><span class="number">02</span><h3>Cabin Crew</h3><p>Career guidance, communication skills, grooming, airline recruitment awareness and interview preparation.</p><a href="#contact">Ask about cabin crew →</a></article><article class="card"><span class="number">03</span><h3>Aircraft Maintenance</h3><p>Explore AME education options, technical career routes and the requirements to enter aircraft maintenance.</p><a href="#contact">Explore technical careers →</a></article><article class="card"><span class="number">04</span><h3>Airport Operations</h3><p>Understand airport, passenger services, ramp operations and ground staff career pathways.</p><a href="#contact">Explore airport careers →</a></article><article class="card"><span class="number">05</span><h3>Aviation Commercial</h3><p>Discover airline reservations, ticketing, customer service and aviation commercial opportunities.</p><a href="#contact">Explore commercial roles →</a></article><article class="card" style="background:#eaf4ff;border-color:#c8e3ff"><span class="number">✦</span><h3>Not sure which path fits?</h3><p>Speak with us to understand your options, eligibility, interests and next steps before making a commitment.</p><a href="#contact">Book a career discussion →</a></article></div></div></section>
+<section class="pale" id="about"><div class="container split"><div class="photo"><div class="photo-badge"><strong>15+ years*</strong><span>Industry experience behind your guidance</span></div></div><div><div class="eyebrow">ABOUT SQUAWK AVIATION</div><h2>Your aviation dream deserves the right direction.</h2><p>Choosing an aviation career is a major decision—for students and their families. We help you understand the route, requirements, costs and opportunities before you commit.</p><p>With aviation industry experience and access to a professional network, Squawk Aviation Services offers personalised career counselling and training pathway guidance for candidates exploring opportunities in India and overseas.</p><ul class="checklist"><li>Personalised course and pathway guidance</li><li>Flight school and training option comparisons</li><li>Licensing process and documentation awareness</li><li>Career preparation and financial planning support</li></ul><a class="btn btn-dark" href="#contact">Speak with an Advisor →</a></div></div></section>
+<section id="pilot"><div class="container"><div class="section-head"><div class="eyebrow">FLAGSHIP PROGRAMME</div><h2>Your dream of flying starts with the right plan.</h2><p>Becoming a commercial pilot takes commitment, preparation and a clear understanding of the pathway. We help you plan the journey from first enquiry to airline career readiness.</p></div><div class="steps"><div class="step"><small>STEP 01</small><h3>Eligibility &amp; Counselling</h3><p>Understand academic, medical and licensing requirements, training choices and your career goals.</p></div><div class="step"><small>STEP 02</small><h3>Flight School Selection</h3><p>Compare suitable schools, course structures, training locations, costs and enrolment requirements.</p></div><div class="step"><small>STEP 03</small><h3>Training &amp; Licensing</h3><p>Plan CPL, instrument and multi-engine training, documentation and relevant DGCA licensing or conversion steps.</p></div><div class="step"><small>STEP 04</small><h3>Airline Preparation</h3><p>Build readiness through technical revision, aptitude, simulator assessment awareness and interview preparation.</p></div></div><div style="text-align:center;margin-top:35px"><a class="btn btn-primary" href="#contact">Plan My Pilot Career →</a></div></div></section>
+<section class="pale" id="destinations"><div class="container"><div class="section-head"><div class="eyebrow">TRAINING DESTINATIONS</div><h2>Explore training opportunities in India and around the world.</h2><p>Every destination has different costs, training conditions and licensing considerations. We help you compare options and make an informed decision.</p></div><div class="destinations"><div class="destination" style="background-image:url('https://images.unsplash.com/photo-1521727857535-28d204a6b7b7?auto=format&fit=crop&w=700&q=80')"><div><h3>India</h3><span>Local training &amp; licensing route</span></div></div><div class="destination" style="background-image:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80')"><div><h3>Philippines</h3><span>Overseas flight training options</span></div></div><div class="destination" style="background-image:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80')"><div><h3>International</h3><span>Explore other training locations</span></div></div><div class="destination" style="background-image:url('https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=700&q=80')"><div><h3>Compare Before You Commit</h3><span>Programme, cost &amp; pathway guidance</span></div></div></div><ul class="checklist"><li>Training programme and school comparisons</li><li>Indicative tuition, accommodation and living costs</li><li>Application, documentation and enrolment guidance</li><li>Licensing and conversion requirements to verify</li></ul><p style="font-size:.85rem">Training destinations and institutions are subject to availability and approval status. Always independently verify current regulatory approvals and licence conversion requirements.</p></div></section>
+<section id="fees"><div class="container"><div class="finance"><div><div class="eyebrow" style="color:#80ceff">FINANCIAL CLARITY</div><h2>Plan your investment before you take off.</h2><p>Pilot training is a significant investment. We help students and families understand the likely cost components and prepare for informed financial discussions.</p><a class="btn btn-primary" href="#contact">Request a Training Cost Discussion →</a></div><div class="cards" style="grid-template-columns:1fr 1fr;gap:12px"><div class="card"><h3>Course Fees</h3><p>Compare tuition and programme charges.</p></div><div class="card"><h3>Living Costs</h3><p>Plan accommodation, transport and daily expenses.</p></div><div class="card"><h3>Additional Costs</h3><p>Understand exams, documents, medicals and licensing expenses.</p></div><div class="card"><h3>Loan Guidance</h3><p>Explore eligibility, bank requirements and paperwork.</p></div></div></div></div></section>
+<section><div class="container"><div class="section-head"><div class="eyebrow">CAREER READINESS</div><h2>Training is the beginning.<br>Preparation comes next.</h2><p>Build confidence for the recruitment process with structured preparation and a better understanding of aviation career expectations.</p></div><div class="pathways"><div class="pathway"><div class="symbol">✈</div><h3>Aspiring Pilots</h3><p>Technical subjects, aptitude, simulator assessment awareness and interview preparation.</p></div><div class="pathway"><div class="symbol">✦</div><h3>Cabin Crew</h3><p>Communication, grooming, group discussion and recruitment preparation.</p></div><div class="pathway"><div class="symbol">⚙</div><h3>AME Candidates</h3><p>Career pathway awareness and technical course guidance.</p></div><div class="pathway"><div class="symbol">⌂</div><h3>Airport Careers</h3><p>Customer service, airport operations and professional communication.</p></div><div class="pathway"><div class="symbol">◎</div><h3>Commercial Roles</h3><p>Reservations, ticketing and airline commercial career awareness.</p></div></div></div></section>
+<section class="pale" id="faq"><div class="container faq"><div class="section-head"><div class="eyebrow">FREQUENTLY ASKED QUESTIONS</div><h2>Before you begin.</h2><p>Get clarity on the route ahead.</p></div><details><summary>How do I become a pilot after Class 12?</summary><p>The pathway generally includes checking academic eligibility, meeting applicable medical requirements, completing required examinations and flight training, and fulfilling licensing requirements. The exact route depends on your circumstances and current DGCA rules.</p></details><details><summary>Can I complete pilot training in India or overseas?</summary><p>There are training options in India and other countries. We help you explore and compare routes, costs and documentation. Before enrolling, verify the school's current approvals and the licence conversion requirements applicable to you.</p></details><details><summary>How much does CPL training cost?</summary><p>The total investment varies by school, country, aircraft availability, training duration, accommodation and additional fees. Contact us for help preparing a cost comparison based on your preferred pathway.</p></details><details><summary>Does completing a CPL or type rating guarantee an airline job?</summary><p>No. Employment depends on airline eligibility, recruitment needs, performance and other requirements. We provide guidance and preparation support, not guaranteed placements.</p></details><details><summary>Can you arrange an education loan?</summary><p>We can help you understand possible financing routes and prepare to discuss eligibility and documentation with banks or financial institutions. Loan approval and terms are determined by the lender.</p></details><details><summary>Do you provide career guidance for roles other than pilots?</summary><p>Yes. We also offer guidance for cabin crew, aircraft maintenance, airport operations and aviation commercial career pathways.</p></details></div></section>
+<section class="cta"><div class="eyebrow" style="color:#80ceff">READY FOR TAKEOFF?</div><h2>Make your next aviation decision with confidence.</h2><p>Tell us about your goals. Let's explore the training route, career options and next steps that may be right for you.</p><a class="btn btn-primary" href="#contact">Start Your Aviation Enquiry →</a></section>
+<section id="contact"><div class="container contact"><div><div class="eyebrow">LET'S TALK</div><h2>Start your aviation journey today.</h2><p>Share a few details and we can begin with your career goal, preferred training location and the questions you want answered.</p><div class="contact-panel"><h3>Squawk Aviation Services</h3><p>Career guidance and training pathway support<br>Hyderabad, India</p><p>Prefer WhatsApp? Use the contact button to connect with our team.</p><a class="btn btn-light" id="headerWhatsApp" href="https://wa.me/919000364697?text=Hello%20Squawk%20Aviation%2C%20I%20would%20like%20career%20guidance." target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div></div><form class="form" id="enquiryForm"><div><label>Full Name<input id="name" required placeholder="Your name"></label></div><div><label>Mobile / WhatsApp<input id="phone" required type="tel" placeholder="Your mobile number"></label></div><div><label>Email Address<input id="email" type="email" placeholder="name@example.com"></label></div><div><label>City &amp; State<input id="city" placeholder="City, State"></label></div><div><label>Course of Interest<select id="course"><option>Pilot Training / CPL</option><option>Cabin Crew</option><option>Aircraft Maintenance</option><option>Airport Operations</option><option>Aviation Commercial</option><option>Other / Career Counselling</option></select></label></div><div><label>Preferred Location<select id="location"><option>India</option><option>Philippines</option><option>Other overseas destination</option><option>Not decided yet</option></select></label></div><div><label>Highest Qualification<input id="qualification" placeholder="e.g. Class 12 / Graduate"></label></div><div><label>Preferred Contact Time<select id="time"><option>Any convenient time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label></div><div class="full"><label>Your Message<textarea id="message" placeholder="Tell us about your aviation career goal or questions"></textarea></label></div><div class="full"><label class="consent"><input type="checkbox" required style="width:auto;margin-right:8px">I agree to be contacted about my enquiry and have read the website Privacy Policy.</label></div><div class="full"><button class="btn btn-primary" type="submit">Send Enquiry via WhatsApp ↗</button><p class="consent">This form opens WhatsApp with your enquiry details. Please review and send the message in WhatsApp to submit it.</p></div></form></div></section>
+</main>
+<footer><div class="container"><div class="footer-grid"><div><a class="brand" href="#home" style="color:white"><img class="site-logo footer-logo" src="assets/Logo.png" alt="Squawk Aviation Services"></a><p style="margin-top:20px">From Aspiration to Aviation.<br>Helping you plan your aviation future with clarity.</p></div><div><h3>Explore</h3><div class="footer-links"><a href="#about">About Us</a><a href="#pilot">Pilot Training</a><a href="#pathways">Career Pathways</a><a href="#destinations">Training Destinations</a><a href="#fees">Fees &amp; Loans</a></div></div><div><h3>Get in Touch</h3><div class="footer-links"><a href="#contact">Enquire Now</a><a href="#faq">FAQs</a><a href="https://wa.me/919000364697" target="_blank" rel="noopener">WhatsApp</a><span>Hyderabad, India</span></div></div></div><div class="copyright">© 2026 Squawk Aviation Services. All rights reserved. <br>Career guidance only. No licence, visa, loan, admission or employment outcome is guaranteed. Verify current regulatory requirements, school approvals and terms independently. <br>*Publish experience claims only if accurate and authorised. Privacy Policy and Terms should be added before collecting enquiries.</div></div></footer>
+<a class="whatsapp" href="https://wa.me/919000364697?text=Hello%20Squawk%20Aviation%2C%20I%20would%20like%20career%20guidance." target="_blank" rel="noopener">WhatsApp Us ↗</a>
+<script>
+const WHATSAPP_NUMBER='919000364697';
+document.getElementById('enquiryForm').addEventListener('submit',function(e){e.preventDefault();const fields=[['Name',document.getElementById('name').value],['Phone',document.getElementById('phone').value],['Email',document.getElementById('email').value],['City',document.getElementById('city').value],['Course',document.getElementById('course').value],['Preferred Location',document.getElementById('location').value],['Qualification',document.getElementById('qualification').value],['Contact Time',document.getElementById('time').value],['Message',document.getElementById('message').value]];const text=['Squawk Aviation Enquiry','',...fields.map(x=>x[0]+': '+(x[1]||'Not provided'))].join('\n');window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(text),'_blank','noopener,noreferrer');});
+</script>
 </body>
 </html>
